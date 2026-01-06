@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>آموزش ریاضی ششم</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>آموزش ریاضی ششم دبستان</h1>
+</header>
+
+<nav>
+    <a href="#">فصل ۱: عدد و الگو</a>
+    <a href="#">فصل ۲: کسر</a>
+    <a href="#">فصل ۳: نسبت</a>
+</nav>
+
+<main>
+    <section class="lesson">
+        <h2>درس: کسرها</h2>
+        <p>
+            کسر از دو قسمت تشکیل شده است:
+            صورت و مخرج.
+        </p>
+
+        <div class="example">
+            <strong>مثال:</strong>
+            <p>کسر ۳/۴ یعنی ۳ قسمت از ۴ قسمت مساوی.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>طراحی شده برای آموزش ریاضی ششم</p>
+</footer>
+
+</body>
+</html>
+body {
+    font-family: Tahoma;
+    direction: rtl;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+}
+
+.lesson {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.example {
+    background-color: #e8f5e9;
+    padding: 10px;
+    margin-top: 10px;
+    border-right: 5px solid #4CAF50;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
